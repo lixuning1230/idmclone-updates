@@ -1,5 +1,5 @@
 {
-  "version": "0.26.0",
-  "url": "https://raw.githubusercontent.com/lixuning1230/idmclone-updates/main/idmclone-0.26.0-setup.exe",
-  "notes": "托盘加「重试最近失败的一条」；安装包支持静默升级（升级前自动停桥接+托盘，装完自动拉回来）"
+  "version": "0.26.1",
+  "url": "https://raw.githubusercontent.com/lixuning1230/idmclone-updates/main/idmclone-0.26.1-setup.exe",
+  "notes": "托盘加「重试最近失败的一条」（沿用原 cookie/referer 重新入队）；安装包支持静默升级，升级前自动停桥接+托盘，装完立刻拉回来；默认更新源改为本仓库"
 }
