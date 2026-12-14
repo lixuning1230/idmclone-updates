@@ -1,5 +1,6 @@
 {
-  "version": "0.26.1",
-  "url": "https://raw.githubusercontent.com/lixuning1230/idmclone-updates/main/idmclone-0.26.1-setup.exe",
-  "notes": "托盘加「重试最近失败的一条」（沿用原 cookie/referer 重新入队）；安装包支持静默升级，升级前自动停桥接+托盘，装完立刻拉回来；默认更新源改为本仓库"
+  "version": "0.27.1",
+  "url": "https://idmclone-dl.pages.dev/idmclone-0.27.1-setup.exe",
+  "sha256": "39bc4b2a2ac6055b1b1b2bf4a4ae4cb534b86a11befb723174d4fd98471bdc01",
+  "notes": "更新包仓库换成自建更新站；修掉“服务器不支持 Range 时半截文件被当成下完”的 bug，下载完一律核对尺寸与 sha256"
 }
