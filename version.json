@@ -1,7 +1,7 @@
 {
-  "version": "0.28.8",
-  "url": "https://github.com/lixuning1230/idmclone-updates/releases/download/v0.28.8/idmclone-0.28.8-setup.exe",
-  "sha256": "640a21ccca0447a56216d4acfef06c330b624885a80f60fc752114e31b7297d7",
-  "notes": "升级体检：启动时自动清旧版本残渣（启动目录 .bak、旧安装包缓存、超大日志），缺 ico/端口被占只记日志不弹窗；命令行加 --self-check",
-  "mirror": "https://idmclone-dl.pages.dev/idmclone-0.28.8-setup.exe"
+  "version": "0.28.9",
+  "url": "https://github.com/lixuning1230/idmclone-updates/releases/download/v0.28.9/idmclone-0.28.9-setup.exe",
+  "sha256": "a03775e21532e2a0d82ca7855ef72007828222f844a00023e893a4805f0a5018",
+  "notes": "修好安装版解析 YouTube 报「unrecognized arguments: -m」：打包后不再把自己当 Python，yt-dlp 在自己的隐藏入口里跑",
+  "mirror": "https://idmclone-dl.pages.dev/idmclone-0.28.9-setup.exe"
 }
