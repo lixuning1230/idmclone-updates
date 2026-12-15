@@ -1,7 +1,7 @@
 {
   "version": "0.28.4",
   "url": "https://github.com/lixuning1230/idmclone-updates/releases/download/v0.28.4/idmclone-0.28.4-setup.exe",
-  "sha256": "7f8f168ab52bc18deb3968d2744f551b0e722fac29f9e53843ecbd8b5583d3b5",
-  "notes": "双击启动沿用安装时记下的落点（OutDir）：界面、自动拉起的桥接、扩展三处同一个目录（0.28.3 那版兜底放错位置没生效，这版改在 gui.main）",
+  "sha256": "df4661faf3d8e859b3401a4b4980736857f25dfef723f794c85e61fcc9f2a43f",
+  "notes": "双击启动沿用安装时记下的落点（OutDir）：界面、自动拉起的桥接、扩展三处同一个目录；托盘被外部关掉时程序自己退出",
   "mirror": "https://idmclone-dl.pages.dev/idmclone-0.28.4-setup.exe"
 }
