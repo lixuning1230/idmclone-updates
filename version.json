@@ -1,6 +1,7 @@
 {
   "version": "0.27.1",
-  "url": "https://idmclone-dl.pages.dev/idmclone-0.27.1-setup.exe",
+  "url": "https://raw.githubusercontent.com/lixuning1230/idmclone-updates/main/idmclone-0.27.1-setup.exe",
   "sha256": "39bc4b2a2ac6055b1b1b2bf4a4ae4cb534b86a11befb723174d4fd98471bdc01",
-  "notes": "更新包仓库换成自建更新站；修掉“服务器不支持 Range 时半截文件被当成下完”的 bug，下载完一律核对尺寸与 sha256"
+  "notes": "更新包仓库换成自建更新站，GitHub raw 当主地址、Pages 当备用；修掉服务器不支持 Range 时半截文件被当成下完的 bug，下载完一律核对尺寸与 sha256",
+  "mirror": "https://idmclone-dl.pages.dev/idmclone-0.27.1-setup.exe"
 }
