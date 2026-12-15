@@ -1,7 +1,7 @@
 {
-  "version": "0.28.7",
-  "url": "https://github.com/lixuning1230/idmclone-updates/releases/download/v0.28.7/idmclone-0.28.7-setup.exe",
-  "sha256": "f185c626710ba3d9d9eb838fc3a153fad875d5bad32a7e9e831aae33dcb28f35",
-  "notes": "清掉启动文件夹里的备份残渣：登录时不再被 7-Zip 弹“无法作为压缩包打开”",
-  "mirror": "https://idmclone-dl.pages.dev/idmclone-0.28.7-setup.exe"
+  "version": "0.28.8",
+  "url": "https://github.com/lixuning1230/idmclone-updates/releases/download/v0.28.8/idmclone-0.28.8-setup.exe",
+  "sha256": "640a21ccca0447a56216d4acfef06c330b624885a80f60fc752114e31b7297d7",
+  "notes": "常规更新",
+  "mirror": "https://idmclone-dl.pages.dev/idmclone-0.28.8-setup.exe"
 }
