@@ -1,6 +1,6 @@
 {
-  "version": "0.29.2",
-  "url": "https://github.com/lixuning1230/idmclone-updates/releases/download/v0.29.2/idmclone-0.29.2-setup.exe",
-  "sha256": "ff5fee072dcbea36d4ba619a72c46212b098b36278c1c38edfd6e677b4e1dfc0",
+  "version": "0.29.3",
+  "url": "https://github.com/lixuning1230/idmclone-updates/releases/download/v0.29.3/idmclone-0.29.3-setup.exe",
+  "sha256": "e3eb24c06307cf076992902eac0bb20b6f8d1efe3674cbabdb5d9d6d9b4948f8",
   "notes": "ffmpeg 内置进安装包（47 MB）：装完不用自己放 ffmpeg，YouTube 1080p 以上直接下并自动合并音轨"
 }
