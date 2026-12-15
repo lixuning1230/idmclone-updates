@@ -1,7 +1,7 @@
 {
-  "version": "0.28.6",
-  "url": "https://github.com/lixuning1230/idmclone-updates/releases/download/v0.28.6/idmclone-0.28.6-setup.exe",
-  "sha256": "56c00e023c99fb79eed39797672a32df86e01eda44e905587652416b002e956f",
-  "notes": "托盘图标换成桌面那张：优先 ico，找不到就从自己 exe 里抽小图标，按 16×16 取图不糊",
-  "mirror": "https://idmclone-dl.pages.dev/idmclone-0.28.6-setup.exe"
+  "version": "0.28.7",
+  "url": "https://github.com/lixuning1230/idmclone-updates/releases/download/v0.28.7/idmclone-0.28.7-setup.exe",
+  "sha256": "f185c626710ba3d9d9eb838fc3a153fad875d5bad32a7e9e831aae33dcb28f35",
+  "notes": "常规更新",
+  "mirror": "https://idmclone-dl.pages.dev/idmclone-0.28.7-setup.exe"
 }
