@@ -1,7 +1,7 @@
 {
   "version": "0.28.0",
   "url": "https://github.com/lixuning1230/idmclone-updates/releases/download/v0.28.0/idmclone-0.28.0-setup.exe",
-  "sha256": "561af79cecff169bbd3d51368adbb9bc26bebb0c80ff1038497bba2b55df1878",
-  "notes": "队列调度：高/普通/低优先级 + 清单窗口上移下移置顶；计划任务支持 02:30 / 12-20 02:30 / +90m 等写法，可每天或仅一次、跑完关机/休眠/退出；剪贴板识别重做，命中可直接开跑",
+  "sha256": "07c8ae2762bf70efa41a0437f9c78a6344a2a74eeb2d349e65024bd569f8f7fe",
+  "notes": "队列调度：高/普通/低优先级 + 清单窗口上移下移置顶（状态列用中文）；计划任务支持 02:30 / 12-20 02:30 / +90m 等写法，可每天或仅一次、跑完关机/休眠/退出；剪贴板识别重做，命中可直接开跑",
   "mirror": "https://idmclone-dl.pages.dev/idmclone-0.28.0-setup.exe"
 }
