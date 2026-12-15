@@ -1,7 +1,7 @@
 {
-  "version": "0.28.1",
-  "url": "https://github.com/lixuning1230/idmclone-updates/releases/download/v0.28.1/idmclone-0.28.1-setup.exe",
-  "sha256": "831f332a2292eaf2e17a28b75e08cd9d7784919881ce6ab548c6733c20cb50c1",
-  "notes": "托盘「退出」改成真的全撤：常驻桥接、托盘图标、下载线程一起停，不再留后台进程；双击启动会自己找桥接（没有就拉一个独立进程），并在日志里打一行启动清单（桥接/托盘/定时/清单）",
-  "mirror": "https://idmclone-dl.pages.dev/idmclone-0.28.1-setup.exe"
+  "version": "0.28.2",
+  "url": "https://github.com/lixuning1230/idmclone-updates/releases/download/v0.28.2/idmclone-0.28.2-setup.exe",
+  "sha256": "32549ec36e1a3252a3957ea1dc61ce291fa255fe728f4acf5beca4d620428203",
+  "notes": "托盘被外部关掉（--stop-all / 任务管理器结束任务）时程序自己退出，不再留看不见的 idmclone.exe；配合 0.28.1 的退出全撤，任何口子退出都不剩后台进程",
+  "mirror": "https://idmclone-dl.pages.dev/idmclone-0.28.2-setup.exe"
 }
