@@ -1,7 +1,7 @@
 {
-  "version": "0.27.2",
-  "url": "https://raw.githubusercontent.com/lixuning1230/idmclone-updates/main/idmclone-0.27.2-setup.exe",
-  "sha256": "71195d2f8bce250df7fe2ec5f15c75fa665e1dcfb2d368a51455643b7ef8c561",
-  "notes": "版本检查改多源兜底：主站不通自动换 GitHub raw，全不通才报错并说明每条原因；窗口版 exe 控制台中文不再乱码；升级后首次启动会提示升了什么；更新包可续传；清掉旧安装包、扩展版本号跟上",
-  "mirror": "https://idmclone-dl.pages.dev/idmclone-0.27.2-setup.exe"
+  "version": "0.28.0",
+  "url": "https://github.com/lixuning1230/idmclone-updates/releases/download/v0.28.0/idmclone-0.28.0-setup.exe",
+  "sha256": "561af79cecff169bbd3d51368adbb9bc26bebb0c80ff1038497bba2b55df1878",
+  "notes": "队列调度：高/普通/低优先级 + 清单窗口上移下移置顶；计划任务支持 02:30 / 12-20 02:30 / +90m 等写法，可每天或仅一次、跑完关机/休眠/退出；剪贴板识别重做，命中可直接开跑",
+  "mirror": "https://idmclone-dl.pages.dev/idmclone-0.28.0-setup.exe"
 }
