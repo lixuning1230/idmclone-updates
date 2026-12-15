@@ -1,7 +1,7 @@
 {
-  "version": "0.27.1",
-  "url": "https://raw.githubusercontent.com/lixuning1230/idmclone-updates/main/idmclone-0.27.1-setup.exe",
-  "sha256": "39bc4b2a2ac6055b1b1b2bf4a4ae4cb534b86a11befb723174d4fd98471bdc01",
-  "notes": "更新包仓库换成自建更新站，GitHub raw 当主地址、Pages 当备用；修掉服务器不支持 Range 时半截文件被当成下完的 bug，下载完一律核对尺寸与 sha256",
-  "mirror": "https://idmclone-dl.pages.dev/idmclone-0.27.1-setup.exe"
+  "version": "0.27.2",
+  "url": "https://raw.githubusercontent.com/lixuning1230/idmclone-updates/main/idmclone-0.27.2-setup.exe",
+  "sha256": "71195d2f8bce250df7fe2ec5f15c75fa665e1dcfb2d368a51455643b7ef8c561",
+  "notes": "版本检查改多源兜底：主站不通自动换 GitHub raw，全不通才报错并说明每条原因；窗口版 exe 控制台中文不再乱码；升级后首次启动会提示升了什么；更新包可续传；清掉旧安装包、扩展版本号跟上",
+  "mirror": "https://idmclone-dl.pages.dev/idmclone-0.27.2-setup.exe"
 }
