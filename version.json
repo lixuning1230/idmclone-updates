@@ -1,7 +1,7 @@
 {
-  "version": "0.28.2",
-  "url": "https://github.com/lixuning1230/idmclone-updates/releases/download/v0.28.2/idmclone-0.28.2-setup.exe",
-  "sha256": "32549ec36e1a3252a3957ea1dc61ce291fa255fe728f4acf5beca4d620428203",
-  "notes": "托盘被外部关掉（--stop-all / 任务管理器结束任务）时程序自己退出，不再留看不见的 idmclone.exe；配合 0.28.1 的退出全撤，任何口子退出都不剩后台进程",
-  "mirror": "https://idmclone-dl.pages.dev/idmclone-0.28.2-setup.exe"
+  "version": "0.28.3",
+  "url": "https://github.com/lixuning1230/idmclone-updates/releases/download/v0.28.3/idmclone-0.28.3-setup.exe",
+  "sha256": "5d6a790534d6b00095f7979dd06d106274f14513825f6f7f483e51724c82b8b1",
+  "notes": "双击启动沿用安装时记下的落点（OutDir）：界面、自动拉起的桥接、扩展三处同一个目录，不再一个 ~/Downloads 一个 D 盘",
+  "mirror": "https://idmclone-dl.pages.dev/idmclone-0.28.3-setup.exe"
 }
