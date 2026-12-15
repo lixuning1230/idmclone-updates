@@ -1,7 +1,7 @@
 {
-  "version": "0.28.5",
-  "url": "https://github.com/lixuning1230/idmclone-updates/releases/download/v0.28.5/idmclone-0.28.5-setup.exe",
-  "sha256": "b9eabeff8f279a72e3480423935673d7045c49f4cbcdcefd323b30550afc9090",
-  "notes": "托盘「退出」修好了：菜单编号与分隔线错位导致点了没反应；退出时先摘图标再退，不再留幽灵图标",
-  "mirror": "https://idmclone-dl.pages.dev/idmclone-0.28.5-setup.exe"
+  "version": "0.28.6",
+  "url": "https://github.com/lixuning1230/idmclone-updates/releases/download/v0.28.6/idmclone-0.28.6-setup.exe",
+  "sha256": "56c00e023c99fb79eed39797672a32df86e01eda44e905587652416b002e956f",
+  "notes": "托盘图标换成桌面那张：优先 ico，找不到就从自己 exe 里抽小图标，按 16×16 取图不糊",
+  "mirror": "https://idmclone-dl.pages.dev/idmclone-0.28.6-setup.exe"
 }
