@@ -1,6 +1,6 @@
 {
-  "version": "0.29.3",
-  "url": "https://github.com/lixuning1230/idmclone-updates/releases/download/v0.29.3/idmclone-0.29.3-setup.exe",
-  "sha256": "e3eb24c06307cf076992902eac0bb20b6f8d1efe3674cbabdb5d9d6d9b4948f8",
-  "notes": "ffmpeg 内置进安装包（47 MB）：装完不用自己放 ffmpeg，YouTube 1080p 以上直接下并自动合并音轨"
+  "version": "0.29.4",
+  "url": "https://github.com/lixuning1230/idmclone-updates/releases/download/v0.29.4/idmclone-0.29.4-setup.exe",
+  "sha256": "3c58e66dabea25a7c387a49ef5ccd0a1b64672c2eb7903c33eac8d79945c81f9",
+  "notes": "HLS 嗅探结果不再显示 m3u8 清单的几 KB 小体积：按 码率×时长 估算整段大小（带 ≈）并标出时长、分片数；「视频流·HLS」可直接选中下载"
 }
